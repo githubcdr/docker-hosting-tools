@@ -1,4 +1,4 @@
-FROM docker.io/rclone/rclone:1.76.0 AS rclone
+FROM docker.io/rclone/rclone:1.76.1 AS rclone
 FROM docker.io/kopia/kopia:0.23.1 AS kopia
 FROM docker.io/restic/restic:0.20.0 AS restic
 FROM ghcr.io/rustic-rs/rustic:v0.12.0 AS rustic
